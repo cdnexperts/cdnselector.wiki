@@ -1,4 +1,4 @@
-CDNS generates 2 types of logs:
+CDN Selector generates 2 types of logs:
 
 * Operations Log
 * Request Log
@@ -16,20 +16,16 @@ This log file should be monitored for any error conditions, and is the first por
 
 
 ##Request Log
-The request log records information about every request served by the application. Its log format is based on W3C logging conventions.
+The request log records information about every request served by the cdns-fronend application. Its log format is based on W3C logging conventions.
 
 A new request log is generated every hour by the application (configurable). Log file names are unique, and once created they are never renamed by the application.
 
-Request log files follow the same format as the Request Router log, including the rules for headers and footers. The supported fields differ slightly, and 2 new fields have been added (`x-preferred-cdn` and `x-cdn`):
-
+The fields in the log are:
 ```
 date time c-ip s-dns x-proto s-parser cs-resource 
 s-resource sc-response-code sc-response x-preferred-cdn x-cdn 
 x-location cs-user-agent s-ip c-port 
 ```
-
-The description of these fields, in the context of the CDN selector is as follows:
-
 
 | Field Name       | Type           | Description |
 |------------------|----------------|-------------|
@@ -46,8 +42,8 @@ The description of these fields, in the context of the CDN selector is as follow
 | x-preferred-cdn  | quotablestring | The first choice CDN for delivery, based on the client’s IP address. E.g.Velocix 
 | x-cdn	           | quotablestring | The actual CDN that was used for delivery. This may differ from the x-preferred-cdn in the event that the first choice CDN is unavailable or unable to service the request. E.g. Akamai
 | x-location	   | quotablestring | The location of the surrogate selected for delivery on the chosen CDN, if known. Currently this is only supported for Velocix. The location is expressed in G2 format.
-| cs-user-agent	quotablestring	User-Agent string included in the request.
+| cs-user-agent	   | quotablestring | User-Agent string included in the request.
 | s-ip	           | unquotedstring | IP address of the server that the client connected to.
 | c-port	   | number         | UDP/TCP port of end-user
 
-Note that the application will never remove a log file. It is the responsibility of the system administrator to put in place a mechanism to collect and clean up log files at suitable periods. 
+Note that the application will never remove a log file - you must put in place a mechanism to clean up.
