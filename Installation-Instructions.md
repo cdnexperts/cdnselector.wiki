@@ -82,5 +82,4 @@ If you would like to alter any of the default settings, such as the database con
 ```
 CDNS_DB_URL=http://admin:newpassword@localhost:5984 node cdns-frontend.js
 ```
-If you have a few settings you can include these in a shell script. The full set of environment variables are listed below. 
-
+If you have a few settings you can include these in a shell script. The full set of environment variables are listed on the [[Configuration--Environment-Variables]] page. 
