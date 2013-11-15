@@ -1,4 +1,3 @@
-## Starting and stopping services
 In a production environment it is recommended that you use a script such as forever to start, monitor and stop the cdns-*.js services. To install forever:
 
 ```
