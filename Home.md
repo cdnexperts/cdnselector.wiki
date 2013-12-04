@@ -13,6 +13,6 @@ Welcome to the cdnselector wiki!
 * [[Server Side Cache Selection|Server-Side-Cache-Selection]] - allow CDN selector to detect traffic overloads, and route directly to the best cache. 
 
 ###Operations
-* [[Starting-and-stopping-services]]
-* [[Port-usage-and-firewall-rules]]
+* [[Starting and stopping services|Starting-and-stopping-services]]
+* [[Port usage and firewall rules|Port-usage-and-firewall-rules]] - and how to bind to port 80
 * [[Logging]]
