@@ -15,3 +15,7 @@ The following pages contain more detail on each stage of the request flow:
 * [[Load Balancer]]
 * [[Server Side Request Routing]]
 * [[Protecting requests with Tokens|Tokens]]
+
+###Detailed diagrams
+
+[[whitelist-check.png]]
