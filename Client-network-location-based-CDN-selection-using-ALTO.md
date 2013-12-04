@@ -6,7 +6,7 @@ The list of network addresses can be managed through the Admin GUI, but in the c
 
 CDN Selector uses the network map, an example of which can be found at http://tools.ietf.org/html/draft-ietf-alto-protocol-17#page-41. 
 
-The network map is fetched at startup, and then at regular intervals. All addresses, regardless of PID, are added to the whitelist. The only exception is any PIDs specified in the ‘altoIgnorePids’ config item.
+The network map is fetched at startup and then at regular intervals. All addresses regardless of PID are added to the whitelist, but it is possible to configure certain PIDs to be ignored.
 
 You can use a standard web server serving static files as a test ALTO service. However, please take note of the following:
 * The web server must return the correct Content-type headers. These are ‘application/alto-networkmap+json’ for network maps and ‘application/alto-directory+json’ for information resource directories.
