@@ -4,6 +4,8 @@ Below the diagram are links to more detailed information about each stage.
 
 Terminology:
 * a _distribution_ is the name of the configuration object that knows which CDNs can be used to deliver content for a particular hostname.
+* a _whitelist_ stores a list of IP ranges that are allowed to access a given CDN.
+* _server side cache selection_ is an API provided by some CDNs to the answer the question "which is the best cache for this request?". It can also tell us whether the CDN has capacity to handle the request.
 
 [[requestflow0.4.0.png]]
 
