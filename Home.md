@@ -1,13 +1,16 @@
 Welcome to the cdnselector wiki!
 
 ###Getting started
-* [[Installation-Instructions]]
-* [[Configuration--Environment-Variables]]
+* [[Installation Instructions|Installation-Instructions]]
+* [[App configuration using environment variables|Configuration--Environment-Variables]]
+* [[Service configuration using the admin GUI|Configuration-Admin-GUI]]
 
 ###Background
-* [[Client-network-location-based-CDN-selection-using-ALTO]]
-* [[How-CDN-Selections-work]]
-* [[Server-Side-Cache-Selection]]
+* [[Request Flow overview|CDN-Selector-Request-Flow]] - a good starting point to see what CDN selector does.
+* [[Client IP Whitelists|Client-IP-Whitelists]] - how to restrict access to a CDN by client IP address
+* [[Client IP Whitelists and ALTO|Client-network-location-based-CDN-selection-using-ALTO]] - simplify management of whitelists using ALTO
+* [[Load Balancing|Load-Balancer]] - spreading traffic across multiple CDNs.
+* [[Server Side Cache Selection|Server-Side-Cache-Selection]] - allow CDN selector to detect traffic overloads, and route directly to the best cache. 
 
 ###Operations
 * [[Starting-and-stopping-services]]
