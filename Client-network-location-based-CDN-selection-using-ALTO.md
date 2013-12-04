@@ -1,4 +1,4 @@
-Each CDN can be configured with a Client IP whitelist. This contains the list of all the networks that are allowed to be directed to the CDN. 
+Each CDN can be configured with a [[Client IP whitelist|Client IP whitelists]]. This contains the list of all the networks that are allowed to be directed to the CDN. 
 
 Typically network operators would use this feature to direct On-Net customers to their own in-house CDN, while directing off-net customers to a global CDN such as Akamai. The whitelist defines which networks are allowed to use the in-house CDN, and all client IPs outside of these ranges are directed to an alternative CDN.
 
