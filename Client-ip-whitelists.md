@@ -2,6 +2,15 @@ Each CDN may have a _client IP whitelist_ associated with it. This is a list of 
 
 If a CDN does not have a whitelist, or it is empty then it is assumed that any client IP is allowed to be directed to that CDN.
 
+The IP address ranges that make up the whitelist are sourced from:
+* The operator manually typing them into the Admin GUI
+* [[Automatic discovery using ALTO|Client-network-location-based-CDN-selection-using-ALTO]]
+...and other sources could be added in future.
+
+When a request is received, the CDN selector will check check each candidate CDN to see if it has a whitelist:
+
+[[whitelist-check.png]]
+
 # Example use of Whitelists
 Lets imagine that an ISP called TelCorp have built their own in-house CDN. They also run a TV service called TelCorpTV (www.telcorptv.com) that is accessible to anyone on the internet, regardless of whether they get their internet connection from TelCorp. However, to get the best experience for their ISP customers they would like it so that any requests emanating from their network are directed to their in-house CDN. Any subscribers from other ISPs can be better served using their global CDN service provided by Akamai.
 
