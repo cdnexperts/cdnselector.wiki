@@ -7,7 +7,7 @@ The IP address ranges that make up the whitelist are sourced from:
 * [[Automatic discovery using ALTO|Client-network-location-based-CDN-selection-using-ALTO]]
 ...and other sources could be added in future.
 
-When a request is received, the CDN selector's whitelist check will perform the following operations:
+When a request is received it follows the [[request flow|CDN-Selector-Request-Flow]] into _Whitelist check_, which will will perform the following operations:
 
 [[whitelist-check.png]]
 
