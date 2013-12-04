@@ -13,7 +13,7 @@ How is this setup in CDN selector? The CDN selector is configured with 2 CDNs:
 
 [[whitelistdemo-cdn-list.png]]
 
-The TelCorpCDN has a Client IP Whitelist configured to it that contains all of the IP ranges belonging to the TelCorp ISP client access network. This could be one big network range, or more likely a list of many network ranges. IPv6 addresses can be used too. In this case we'll use:
+The TelCorpCDN has a Client IP Whitelist configured that contains all of the IP ranges belonging to the TelCorp ISP client access network. This could be one big network range, or more likely a list of many network ranges. IPv6 addresses can be used too. In this case we'll use:
 
 * 171.12.0.0/16
 * 175.19.128.0/17
@@ -49,3 +49,8 @@ Eric uses a different ISP, but also likes to watch the same channel from his iPa
 * The first choice CDN is TelCorpCDN - it has a whitelist configured so CDNSelector checks to see if 171.12.7.231 is in the whitelist. _It is not_, so remove TelCorpCDN from the list of candidate CDNs.
 * The second choice CDN is Akamai is now the front-runner. It does not have a whitelist configured so it is assumed that anyone can access this CDN.
 * All other checks pass OK (such as load balancing, tokens, availability, etc), so Eric's iPad is redirected to the Akamai CDN to play out the content.
+
+#Managing Whitelists using ALTO
+For large ISPs the list of network addresses could be quite large and subject to change regularly. In such cases the ISP might provide access to an ALTO service that will allow CDN selector to automatically discover and update the whitelist. 
+
+See the page [[Client-network-location-based-CDN-selection-using-ALTO]] for more details.
