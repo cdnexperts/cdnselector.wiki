@@ -1,4 +1,4 @@
-In a production environment it is recommended that you use a script such as [[forever|https://github.com/nodejitsu/forever]] or [[PM2|https://github.com/Unitech/pm2]] to start, monitor and stop the cdns-*.js services. 
+In a production environment it is recommended that you use a process manager such as [[forever|https://github.com/nodejitsu/forever]] or [[PM2|https://github.com/Unitech/pm2]] to start, monitor and stop the cdns-*.js services. 
 
 To install forever:
 ```
