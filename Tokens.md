@@ -39,8 +39,7 @@ However, we can still demonstrate signed URLs for a single file using Progressiv
 
 
 
-
----
+##Example cases
 Here are some examples of how to handle Tokens for on-net clients being served by a Velocix CDN. Rules:
 
 1) All URL based tokens are passed straight-thru without modification.
@@ -48,7 +47,7 @@ Here are some examples of how to handle Tokens for on-net clients being served b
 
 Examples:
 
-###Scenario 1) Token in querystring (pass-thru)
+####Scenario 1) Token in querystring (pass-thru)
 Input: 
 http://vod.example.com/movies/chunk1.ts?authtoken=<base-64-HMAC-token>
 
@@ -56,7 +55,7 @@ Redirection:
 HTTP/1.1 302 Moved
 Location: http://198.51.100.1/wp/vod.example.com/movies/chunk1.ts?authtoken=<base-64-HMAC-token>
 
-###Scenario 2) Token in path with ; or , (pass-thru)
+####Scenario 2) Token in path with ; or , (pass-thru)
 Does this token need removing from the path before passing to SSCSv2? Probably not, but needs checking
 
 Input: http://vod.example.com/movies,authtoken=<base-64-HMAC-token>/chunk1.ts
@@ -64,7 +63,7 @@ Input: http://vod.example.com/movies,authtoken=<base-64-HMAC-token>/chunk1.ts
 Redirection: HTTP/1.1 302 Moved
 Location: http://198.51.100.1/wp/vod.example.com/movies,authtoken=<base-64-HMAC-token>/chunk1.ts
 
-###Scenario 3) Token in cookie (rewrite to URL parameters)
+####Scenario 3) Token in cookie (rewrite to URL parameters)
 
 This requires the WP object to have 'rewrite authorization parameters to cookie' enabled.
 
