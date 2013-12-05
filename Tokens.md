@@ -32,18 +32,16 @@ If a Velocix HMAC token is present on the inbound request to CDN selector, the a
 * Tokens should ideally use a pathURI rather than a protohash. If a token is presented without a pathURI, the corresponding Amazon cloudfront URL will be vaild for that entire domain
 
 
-## HTTP Adaptive Streaming with Amazon
+## HTTP Adaptive Streaming with Amazon CloudFront
 Amazon's signed URLs make no provision for adaptive streaming. To serve HLS with signed URLs you must dynamically create a m3u8 containing session-specific URLs.
 
 However, we can still demonstrate signed URLs for a single file using Progressive download
 
-
-
-##Example cases
+##Example cases for Velocix
 Here are some examples of how to handle Tokens for on-net clients being served by a Velocix CDN. Rules:
 
-1) All URL based tokens are passed straight-thru without modification.
-2) All Cookie based tokens are written to query-string parameters in order to survive the redirection. If necessary, the token can be put back into a Cookie by the Velocix DA using the 'rewrite auth params to cookie' feature (necessary for adaptive streaming).
+1. All URL based tokens are passed straight-thru without modification.
+2. All Cookie based tokens are written to query-string parameters in order to survive the redirection. If necessary, the token can be put back into a Cookie by the Velocix DA using the 'rewrite auth params to cookie' feature (necessary for adaptive streaming).
 
 Examples:
 
