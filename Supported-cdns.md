@@ -8,7 +8,7 @@ For features such as token support and server side cache selection which have sp
 CDN Selector knows about the following CDNs:
 
 | CDN                 | Inbound token format | Outbound token format | Server Side Cache Selection | Notes |
-|---------------------|----------------------|-----------------------|-----------------------------|-------|
+|---------------------|:--------------------:|:---------------------:|:---------------------------:|-------|
 | Akamai              |                      |                       |                             | Supported as a generic CDN, with work underway to add token support |
 | Amazon Cloudfront   |                      | X                     |                             |       |
 | Rackspace CloudFiles |                     |                       |                             | Supported as a Generic CDN.      |
