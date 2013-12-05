@@ -1,4 +1,4 @@
-Inbound requests can be protected with a token, either in the URL query string or as a Cookie. CDN Selector uses this token to check that the link was followed from a trusted source. The inbound token should be in the Velocix HMAC format (support for other inbound token formats is in progress).
+Inbound requests can be protected with an authentication token containing a cryptographic signature, either in the URL query string or as a Cookie. CDN Selector uses this token to check that the link was followed from a trusted source. The inbound token should be in the Velocix HMAC format (support for other inbound token formats is in progress).
 
 If the request is routed to a Velocix CDN the token will be passed through unchecked in the redirection as a querystring parameter. No validation takes place because it is assumed that the target CDN will validate the token and enforce any policies.
 
