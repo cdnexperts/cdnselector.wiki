@@ -10,7 +10,7 @@ CDN Selector knows about the following CDNs:
 
 | CDN                 | Inbound token format | Outbound token format | Server Side Cache Selection | Notes |
 |---------------------|:--------------------:|:---------------------:|:---------------------------:|-------|
-| Akamai              |                      |                       |                             | Supported as a generic CDN, with work underway to add token support |
+| Akamai              | Under development    | Under Development     |                             | Supported today as a generic CDN, with work underway to add token support |
 | Amazon Cloudfront   |                      | X                     |                             |       |
 | Rackspace CloudFiles |                     |                       |                             | Supported as a Generic CDN.      |
 | Velocix              | X                   | X                     | X                           |       |
