@@ -7,6 +7,8 @@ It is optional whether you set these environment variables. If unset, then the d
 | CDNS_DB_URL                | The URL used to connect to the database, including username and password. | http://admin:cdnsadmin@localhost:5984 |
 | CDNS_PORT                  | The port used by cdns-frontend to receive requests from end users. Note that on most Linux platforms if you set this to less than 1024 you will need to start the app as root using sudo (it will setuid back to the original user after binding to the port). | 8888 |
 | CDNS_CONSOLE_PORT          | The port used by cdns-backend to serve the admin console | 3000 |
+| CDNS_CONSOLE_USER          | The username for logging into the admin console | admin |
+| CDNS_CONSOLE_PASS          | The password for logging into tha admin console | admin |
 | CDNS_LOG_LEVEL             | The level of operations log verbosity. Possible values are `error`, `warn`, `info`, `debug`. | info |
 | CDNS_LOG_DIR               | The directory to write request logs to. This is only for request logs - operational logging is always direct to STDOUT | log |
 | CDNS_LOG_ROTATION_INTERVAL | How frequently (in seconds) to open a new request log file. | 3600 |
