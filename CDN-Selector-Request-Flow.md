@@ -11,7 +11,6 @@ Terminology:
 
 
 The following pages contain more detail on each stage of the request flow:
-* [[Service Configuration]]
 * [[Client IP Whitelists]]
 * [[Load Balancer]]
 * [[Server Side Request Routing]]
