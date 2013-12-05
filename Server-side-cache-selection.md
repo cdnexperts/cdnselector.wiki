@@ -22,6 +22,8 @@ If it is supported for the current CDN Type, then a field will appear allowing y
 
 [[sscs-enable.png]]
 
+When you go to use this CDN in a distribution there is no need to configure a hostname, since this will by dynamically set using the SSCS request. 
+
 ## Request Flow
 Server Side cache selection happens towards the end of the [[request flow|CDN-Selector-Request-Flow]], after the top choice CDN has been identified. 
 
