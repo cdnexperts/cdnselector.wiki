@@ -27,5 +27,5 @@ Server Side cache selection happens towards the end of the [[request flow|CDN-Se
 
 If the top choice CDN has this feature enabled, a request will be sent to the CDN request router which will indicate whether the CDN is capable of serving the request, and which cache should be used.
 
-
+[[sscs.png]]
 
