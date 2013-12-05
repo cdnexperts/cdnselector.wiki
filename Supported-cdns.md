@@ -1,9 +1,10 @@
-For a CDN to work with CDN Selector it must support the following:
+CDN Selector can work with almost any CDN that delivers content using HTTP.
 
-* Serves content using HTTP (more protocols such as RTMP could be added in future)
-* Present content with a URL path that matches how the content is stored on the Origin.
+The CDN must present content with a URL path that matches how the content is stored on the Origin. This is so that a request for http://cdnselector.com/path/to/content can easily be redirected to http://cdn1.com/path/to/content without any URL manipulation other than changing the hostname.
 
-For features such as token support and server side cache selection which have specific implementations for each CDN, a specialized 'driver' library must be developed.
+It is possible that path rewriting will be added in future if the need arises.
+
+For features such as Authentication tokens and server side cache selection which have specific implementations for each CDN, a specialized 'driver' library must be developed.
 
 CDN Selector knows about the following CDNs:
 
