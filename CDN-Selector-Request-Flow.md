@@ -21,3 +21,5 @@ The following pages contain more detail on each stage of the request flow:
 [[whitelist-check.png]]
 
 [[loadbalancing-request-flow.png]]
+
+[[sscs.png]]
