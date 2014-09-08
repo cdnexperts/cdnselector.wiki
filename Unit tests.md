@@ -17,7 +17,7 @@ or
 
 You should see output similar to this:
 
-`
+```
 doofus-2:cdnselector tony$ mocha --recursive --reporter list integration-tests/
 
   ․ cdns-frontend [A: IP Whitelist] A1: Untokenized request from on-net client should be sent to velocix via SSCS: 7190ms
@@ -43,4 +43,4 @@ doofus-2:cdnselector tony$ mocha --recursive --reporter list integration-tests/
   ․ console #startup should startup ok: 42ms
 
   20 passing (33 seconds)
-`
+```
