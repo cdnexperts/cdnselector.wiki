@@ -18,8 +18,6 @@ or
 You should see output similar to this:
 
 ```
-doofus-2:cdnselector tony$ mocha --recursive --reporter list integration-tests/
-
   ․ cdns-frontend [A: IP Whitelist] A1: Untokenized request from on-net client should be sent to velocix via SSCS: 7190ms
   ․ cdns-frontend [A: IP Whitelist] A2: Untokenized request from off-net client should be sent to Amazon: 1061ms
     cdns-frontend [B: Inbound Velocix Tokens] B1: should allow an inbound Velocix token in the querystring to pass-thru unchanged to the Velocix C  ․ cdns-frontend [B: Inbound Velocix Tokens] B1: should allow an inbound Velocix token in the querystring to pass-thru unchanged to the Velocix CDN: 2120ms
