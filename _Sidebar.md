@@ -7,7 +7,7 @@
 * [[Request Flow overview|CDN-Selector-Request-Flow]]
 * [[Client IP Whitelists|Client-IP-Whitelists]]
 * [[Client IP Whitelists and ALTO|Client-network-location-based-CDN-selection-using-ALTO]]
-* [[Load Balancing|Load-Balancer]] - spreading traffic across multiple CDNs.
+* [[Load Balancing|Load-Balancer]]
 * [[Server Side Cache Selection|Server-Side-Cache-Selection]]
 * [[Protecting content with Tokens|Authorization Tokens]]
 * [[List of supported CDNs|Supported CDNs]]
