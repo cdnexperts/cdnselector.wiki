@@ -4,13 +4,13 @@ The CDN must present content with a URL path that matches how the content is sto
 
 It is possible that path rewriting will be added in future if the need arises.
 
-For 'specialized' features such as [[Authentication tokens|Tokens]] and [[server side cache selection|Server-side-cache-selection]] which have specific implementations for each CDN, a specialized 'driver' library must be developed.
+For 'specialized' features such as [[Authorization Tokens]] and [[server side cache selection|Server-side-cache-selection]] which have specific implementations for each CDN, a specialized 'driver' library must be developed.
 
 CDN Selector has specialized support for the CDNs:
 
 | CDN                 | Inbound token format | Outbound token format | Server Side Cache Selection | Notes |
 |---------------------|:--------------------:|:---------------------:|:---------------------------:|-------|
-| Akamai              | Under development    | Under Development     |                             | Supported today as a generic CDN, with work underway to add token support |
-| Amazon Cloudfront   |                      | X                     |                             |       |
+| Akamai              | X                    | X                     |                             |       |
+| Amazon Cloudfront   | X                    | X                     |                             |       |
 | Rackspace CloudFiles |                     |                       |                             | Supported as a Generic CDN.      |
 | Velocix              | X                   | X                     | X                           |       |
