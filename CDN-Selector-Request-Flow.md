@@ -13,8 +13,8 @@ Terminology:
 The following pages contain more detail on each stage of the request flow:
 * [[Client IP Whitelists]]
 * [[Load Balancer]]
-* [[Server Side Request Routing]]
-* [[Protecting requests with Tokens|Tokens]]
+* [[Server Side Cache Selection]]
+* [[Protecting requests with Tokens|Authorization Tokens]]
 
 ###Detailed diagrams
 
