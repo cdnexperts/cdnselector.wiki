@@ -19,10 +19,3 @@ Currently CDN selector will only copy across the following policies when convert
 - IP address
 
 Any other policies set on the inbound token will be dropped in the event that token conversion is needed.
-
-##Limitations on inbound tokens
-
-* Must be in the Velocix HMAC format (other formats coming soon!)
-* only one pathURI can be specified.
-* c-ip must be a standard IPv4 CIDR format (for example, 10.52.176.0/24), or a single IPv4 address. IPv6 is not supported by Amazon Cloudfront.
-* Tokens should ideally use a pathURI rather than a protohash. If a token is presented without a pathURI, the corresponding Amazon cloudfront URL will be vaild for that entire domain
