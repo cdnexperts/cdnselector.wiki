@@ -7,7 +7,7 @@ Note that if the source token is valid for the target CDN, the token will pass t
 Also note that CDN selector will not enforce policies such as expiry or URL paths - we expect the target CDN to do that. CDN selector will only check that the signature is valid in order to prevent the minting of a valid outbound token in exchange for an invalid inbound token.
 
 ##Which tokens are supported?
-- Akamai Secure HD Authorization Tokens, as described in the documeny 'Akamai SecureHD Policy Editor (SPE) - User’s Guide'.
+- Akamai Secure HD Authorization Tokens, as described in the document 'Akamai SecureHD Policy Editor (SPE) - User’s Guide'.
 - Amazon Cloudfront Signed URLs, as described here: [http://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-signed-urls-overview.html]
 - Velocix HMAC tokens
 
