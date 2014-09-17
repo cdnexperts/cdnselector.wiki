@@ -13,3 +13,4 @@ It is optional whether you set these environment variables. If unset, then the d
 | CDNS_LOG_DIR               | The directory to write request logs to. This is only for request logs - operational logging is always direct to STDOUT | log |
 | CDNS_LOG_ROTATION_INTERVAL | How frequently (in seconds) to open a new request log file. | 3600 |
 | CDNS_LOAD_BALANCE_PERIOD   | The load balancer has targets to send a certain proportion of requests to a given CDN. Periodically the actual proportions achieved will be reset to 0. This is to make it easier to recover from a CDN being unavailable for an extended period. This config item controls how often the state is reset (in milliseconds) | 60000 |
+| CDNS_STICKY_SESSION_TIMEOUT | How much inactivity should we allow between requests of a 'sticky session' (in seconds) | 30 |  
