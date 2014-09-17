@@ -11,7 +11,7 @@ Welcome to the cdnselector wiki!
 * [[Client IP Whitelists and ALTO|Client-network-location-based-CDN-selection-using-ALTO]] - simplify management of whitelists using ALTO
 * [[Load Balancing|Load-Balancer]] - spreading traffic across multiple CDNs.
 * [[Server Side Cache Selection|Server-Side-Cache-Selection]] - allow CDN selector to detect traffic overloads, and route directly to the best cache. 
-* [[Protecting content with Tokens|Tokens]]
+* [[Protecting content with Tokens|Authorization Tokens]]
 * [[List of supported CDNs|Supported CDNs]]
 
 ###Operations
