@@ -34,6 +34,18 @@ The load balancer monitors which CDN was actually used so that it can maintain a
 
 If a CDN has been unavailable for several hours then it might take hours or days to re-balance. For this reason, the load balancer only tries to reach the target load over a short period (60 seconds by default), before resetting all counters to 0.
 
+##Sticky Sessions
+In most cases CDN selector has no need to be concerned with sessions, since with most clients the initial redirect causes all subsequent requests to be sent directly to the target CDN. 
+
+However, some players (notably Flash player) continue to send subsequent links back to the original domain after following a relative link. This means that in the case of adaptive video playback, each video segment could potentially be served by a different CDN. This might be OK from the consumer's point of view, but for any CDN operator or Service Provider who performs log analysis it will make it very difficult to piece together the original session.
+
+For this reason, CDN Selector load balancer is 'Sticky'. If several requests from the same client are received in a short period of time then the client will (usually) be sent to the same CDN. This is implemented as follows:
+* When CDN selector sends a redirection, it sets a Cookie indicating which CDN should be used for subsequent requests
+* The Cookie has a validity time of 30 seconds (configurable)
+* The Cookie is restricted to the same path as the current request, such that if a different video (or other resource) is requested then this will be considered a separate session.
+* The next request from the client will send the Cookie, which requests (but does not require) CDN selector to use a particular CDN.
+* If the requested CDN is enabled an able to service the request (according to Server Side Cache selection, if enabled) then the same CDN is used. Otherwise the next highest choice CDN will be used instead.
+ 
 ##Load balancing algorithm 
 Inputs to the load balancer are: 
 * Target load percentages for each distribution, as configured in the Admin GUI.
