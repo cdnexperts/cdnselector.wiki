@@ -3,7 +3,7 @@ CDN Selector's load balancer can be used to spread load across multiple CDNs. Th
 An example use case would be that an operator wants to send 90% of their traffic to their main CDN provider, but keep 10% going to the backup CDN to ensure that the content remains fresh in the caches.
 
 
-##Configuring Load Balancing
+## Configuring Load Balancing
 You can enable the load balancer feature on a per-distribution basis using the admin GUI. 
 
 Edit a distribution, and set the _Selection Mode_ to 'Loadbalance':
@@ -16,7 +16,7 @@ Dragging the order of the CDN providers is still possible, but its only use is t
 
 [[loadbalancing-editor.png]]
 
-##Treating on-net customers differently
+## Treating on-net customers differently
 ISP operators that have in-house CDNs might want to use the load balancer for all their off-net traffic, but have their on-net customers always use the in-house CDN (unless it is out of service).
 
 Such an operator would have a CDN configured with a [[Client IP whitelist|Client-IP-Whitelists]] identifying which network ranges are considered on-net. For such CDNs, clicking the _Configure_ button reveals an option to _Override loadbalancer for whitelisted IPs_. 
@@ -27,14 +27,14 @@ Selecting this option will ensure that if the client IP matches the whitelist th
 
 If there are two or more CDNs configured with whitelists and the client's IP resides in more than one whitelist, then each of these CDNs will be given highest priority and the load balancer will apply the usual load balancing algorithms to this subset of CDNs to determine which should handle the request. This might be useful if an ISP had 2 or more in-house CDNs capable of delivering the content (perhaps a trial of a new CDN vendor).
 
-##Handling outages
+## Handling outages
 The load balancer does not have the final say in determining whether a request goes to a specific CDN. It simply recommends an order of priority of the CDNs based on targets set by the operator. The load balancer sits in the [[request flow|CDN-Selector-Request-Flow]] upstream of the CDN availability check, so there is always the chance that the first choice CDN will be rejected due to it being unavailable.
 
 The load balancer monitors which CDN was actually used so that it can maintain a counters on how much load is sent to each CDN. If a CDN is not receiving traffic for some reason, then the load balancer will notice that the CDN is behind its target and will try to push more traffic towards it in order to re-balance. This means that when the CDN comes back into service there will be a short period where most requests are sent to it in order to rebalance the load.
 
 If a CDN has been unavailable for several hours then it might take hours or days to re-balance. For this reason, the load balancer only tries to reach the target load over a short period (60 seconds by default), before resetting all counters to 0.
 
-##Sticky Sessions
+## Sticky Sessions
 In most cases CDN selector has no need to be concerned with sessions, since with most clients the initial redirect causes all subsequent requests to be sent directly to the target CDN. 
 
 However, some players (notably Flash player) continue to send subsequent links back to the original domain after following a relative link. This means that in the case of adaptive video playback, each video segment could potentially be served by a different CDN. This might be OK from the consumer's point of view, but for any CDN operator or Service Provider who performs log analysis it will make it very difficult to piece together the original session.
@@ -46,7 +46,7 @@ For this reason, CDN Selector load balancer is 'Sticky'. If several requests fro
 * The next request from the client will send the Cookie, which requests (but does not require) CDN selector to use a particular CDN.
 * If the requested CDN is enabled an able to service the request (according to Server Side Cache selection, if enabled) then the same CDN is used. Otherwise the next highest choice CDN will be used instead.
  
-##Load balancing algorithm 
+## Load balancing algorithm 
 Inputs to the load balancer are: 
 * Target load percentages for each distribution, as configured in the Admin GUI.
 * Actual load percentages for each distribution, which are received whenever the final choice of CDN is made at the end of the [[request flow|CDN-Selector-Request-Flow]].
