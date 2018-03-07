@@ -10,12 +10,12 @@ The advantages of using server-side cache selection are:
     The response from the routing service will indicate whether a particular request can be handled or not. If the routing request fails due to heavy load, or is denied due to misconfiguration, then CDN selector can react by failing over to an alternative CDN.  
     The CDN selector can also assume that if the interface is non-responsive then the CDN is in bad health, and an alternative should be used.
 
-##Feature Availability
+## Feature Availability
 Currently CDN selector supports this feature for the following CDNs:
 * __Velocix (SSCSv2 interface)__  
     you must activate this feature in the Velocix Admin Console and add the IP address(es) of CDN selector frontends.
 
-##Enabling Server-Side Cache Selection
+## Enabling Server-Side Cache Selection
 When creating or editing a CDN, the _CDN Type_ field will be used to determine whether Server-Side Request Routing can be used.
 
 If it is supported for the current CDN Type, then a field will appear allowing you to type in the URL of the Server Side Cache Selection interface.
