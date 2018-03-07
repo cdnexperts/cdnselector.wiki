@@ -16,7 +16,7 @@ You can use a standard web server serving static files as a test ALTO service. H
           "tag": "1266506148"
      }
 
-##Example ALTO Resource directory
+## Example ALTO Resource directory
 
 ```
 {
@@ -89,7 +89,7 @@ You can use a standard web server serving static files as a test ALTO service. H
 
 See also http://demo.cdnexperts.net/demo/cdns/alto/directory.altod
 
-##Example ALTO Network map
+## Example ALTO Network map
 
 ```
 {
