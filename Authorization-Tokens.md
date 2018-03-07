@@ -8,7 +8,7 @@ Also note that CDN selector will not enforce policies such as expiry or URL path
 
 ## Which tokens are supported?
 - Akamai Secure HD Authorization Tokens, as described in the document 'Akamai SecureHD Policy Editor (SPE) - User’s Guide'.
-- Amazon Cloudfront Signed URLs, as described here: [http://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-signed-urls-overview.html]
+- Amazon Cloudfront Signed URLs, as described here: http://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-signed-urls-overview.html
 - Velocix HMAC tokens
 
 ## Limitations on Token Policies
