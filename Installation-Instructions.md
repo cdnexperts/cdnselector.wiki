@@ -8,7 +8,7 @@ You will need:
 * CouchDB (1.3.0 or later) - http://couchdb.apache.org/
 * Git
 
-####1) Install Node.js 
+#### 1) Install Node.js 
 Or alternatively, get it from here: http://nodejs.org/download/.
 
 ```
@@ -22,7 +22,7 @@ node -v
 cd ..
 ```
 
-####2) Install and start CouchDB:
+#### 2) Install and start CouchDB:
 For Mac OS X and Windows you can download binaries from http://couchdb.apache.org/. For Linux your best option is usually to download and build from source:
 
 ```
@@ -57,7 +57,7 @@ sudo service couchdb start
 If you want a quick and easy way to get running with CouchDB, you could also try the free hosted service at http://www.iriscouch.com/.
 
 
-####3) Clone the CDN Selector repo and download Javascript dependencies. 
+#### 3) Clone the CDN Selector repo and download Javascript dependencies. 
 The application uses the Node Package Manager (npm) to automatically download the required Open Source Javascript libraries.
 ```
 git clone https://github.com/cdnexperts/cdnselector.git
@@ -65,7 +65,7 @@ cd cdnselector
 npm install
 ```
 
-####4) Start the CDNS processes
+#### 4) Start the CDNS processes
 Note that there are 2 processes - the `cdns-backend.js` which takes care of the Admin console and other backend services. Then there's the `cdns-frontend.js` which handles requests from end-users. These are seperate because a typical deployment would consist of many cdn-frontend instances, with only 1 or 2 cdns-backends to manage the service.
 
 ```
@@ -83,7 +83,7 @@ If you would like to alter any of the default settings, such as the database con
 CDNS_DB_URL=http://admin:newpassword@localhost:5984 node cdns-frontend.js
 ```
 
-##Next steps
+## Next steps
 If you have a few settings you can include these in a shell script. The full set of environment variables are listed on the [[Configuration--Environment-Variables]] page. 
 
 If you are using a firewall you should review [[Port-usage-and-firewall-rules]].
